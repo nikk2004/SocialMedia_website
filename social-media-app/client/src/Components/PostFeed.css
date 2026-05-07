@@ -1,0 +1,125 @@
+/* PostFeed.css */
+
+/* 2-column grid layout */
+.post-grid {
+  max-width: 1000px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  padding: 0 20px;
+}
+
+/* Post card with vibrant & readable background */
+.post-card {
+  background: linear-gradient(135deg, #9e539e, #8f7d85); /* Soft blue to gray */
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+  animation: pop 0.3s ease;
+  color: #222;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Simple fade/pop animation */
+@keyframes pop {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Header info */
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+/* Image styling */
+.post-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 10px 0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Like/Delete buttons */
+.post-actions {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.post-actions button {
+  padding: 6px 14px;
+  border: none;
+  background: linear-gradient(to right, #6a11cb, #2575fc); /* Purple to Blue */
+  color: white;
+  font-weight: 600;
+  font-size: 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.post-actions button:hover {
+  opacity: 0.85;
+}
+
+/* Comment input area */
+.comment-section {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.comment-input {
+  flex: 1;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 10px;
+  background: #f3f3f3;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.comment-section button {
+  background-color: #8e44ad;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.comment-section button:hover {
+  background-color: #732d91;
+}
+
+/* Comment display area */
+.comment-list {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #333;
+}
+
+.comment-list p {
+  margin-bottom: 5px;
+}
+
+/* Optional: Make responsive on small screens */
+@media screen and (max-width: 768px) {
+  .post-grid {
+    grid-template-columns: 1fr;
+  }
+}

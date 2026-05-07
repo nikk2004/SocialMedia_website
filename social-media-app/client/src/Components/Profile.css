@@ -1,0 +1,118 @@
+/* Profile.css */
+
+.profile-wrapper {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: linear-gradient(to right, #e0c3fc, #8ec5fc);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  font-family: 'Segoe UI', sans-serif;
+  color: #2c003e;
+}
+
+.profile-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #5f27cd;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #8e44ad;
+  box-shadow: 0 5px 15px rgba(142, 68, 173, 0.3);
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.profile-info h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  color: #4a0072;
+}
+
+.profile-info p {
+  margin: 5px 0;
+  font-size: 1rem;
+  color: #2d0f4c;
+}
+
+.bio-text {
+  font-style: italic;
+  color: #d63384;
+}
+
+.handle {
+  font-size: 0.9rem;
+  color: #6a0572;
+}
+
+.edit-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: linear-gradient(to right, #d38312, #a83279);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.edit-btn:hover {
+  background: linear-gradient(to right, #a83279, #d38312);
+}
+
+.edit-card {
+  margin-top: 30px;
+  background: linear-gradient(to right, #fccb90, #d57eeb);
+  border: 2px dashed #a29bfe;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.edit-card h3 {
+  color: #6a0572;
+  margin-bottom: 15px;
+}
+
+.edit-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #b47aea;
+  font-size: 1rem;
+  background-color: #f3e6ff;
+  color: #2c003e;
+}
+
+.edit-card button {
+  background: linear-gradient(to right, #0fd850, #f9f047);
+  color: #000;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.edit-card button:hover {
+  background: linear-gradient(to right, #f9f047, #0fd850);
+}
